@@ -30,4 +30,4 @@ test-results/
 # Tool artifacts
 .serena/
 *.local.yml
-!​.env.example
+!.env.example
